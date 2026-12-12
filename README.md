@@ -27,9 +27,6 @@
   
 
 - 💻 I’m currently learning Typescript at the moment  
-  
-
-- ⚡ Fun fact: 저는 한국어를 공부하고 있습니다 (I'm studying Korean)  
 
 
 </td></tr></table>  
